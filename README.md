@@ -56,6 +56,17 @@
 
 ---
 
+## 🧩 Ontology (TBox) extension
+
+This repository adds an independent ontology module (separate storage, API and WebUI tab; no
+interaction with the knowledge graph or retrieval). It imports standard RDF/OWL formats
+(Turtle, RDF/XML, JSON-LD, N-Triples), extracts only the TBox (classes, properties, restrictions),
+validates it, supports read-only SPARQL and exports back to RDF.
+
+- Implementation (Chinese, detailed): [docs/Ontology-Implementation-zh.md](docs/Ontology-Implementation-zh.md)
+- Usage and REST API: [docs/Ontology-zh.md](docs/Ontology-zh.md)
+- Reproduce the demo, including the bundled index: [docs/ReproduceDemo-zh.md](docs/ReproduceDemo-zh.md)
+
 ## 🎉 News
 - [2026.07]🎯[New Feature]: Add **Smart Heading** recognition feature for word documents.
 - [2026.05]🎯[New Feature]: **Merge RagAnything into LightRAG**🎉. Multimodal content parsing and extraction via **MinerU / Docling** services.

@@ -136,6 +136,8 @@ EMBEDDING_TOKEN_LIMIT=8192
 
 ## 本体（Ontology）功能
 
+实现细节见 [`Ontology-Implementation-zh.md`](Ontology-Implementation-zh.md)。
+
 - WebUI 顶部「本体」tab：图谱（sigma 力导向图，类 / 属性节点，点击出详情）、类、
   属性、约束、校验、SPARQL。
 - 导入 `.ttl / .owl / .rdf / .xml / .jsonld / .nt`；TBox only（不含实例/ABox）；

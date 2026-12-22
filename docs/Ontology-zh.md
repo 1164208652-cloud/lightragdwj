@@ -1,5 +1,8 @@
 # 本体（Ontology）模块
 
+> 架构与实现细节（解析 / TBox 抽取规则 / 存储 / API / 前端图谱）见
+> [`Ontology-Implementation-zh.md`](Ontology-Implementation-zh.md)。
+
 LightRAG 本体 tab 是一个**独立于知识图谱**的功能：只管理本体模型（TBox：类、属性、约束），
 不读写知识图谱，不参与检索。数据存在 `<working_dir>/ontology/<id>/`：
 `ontology.ttl`（规范化 Turtle）、`model.json`（API/UI 读取的 TBox 模型）、`meta.json`（名称、

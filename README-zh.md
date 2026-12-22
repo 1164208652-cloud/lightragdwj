@@ -76,6 +76,16 @@
 
 ---
 
+## 🧩 本体（Ontology）扩展
+
+本仓库额外提供一个**独立**的本体（TBox）模块：独立存储、独立 API、独立 WebUI tab，不与知识图谱或
+检索交互。支持导入标准 RDF/OWL 格式（Turtle / RDF-XML / JSON-LD / N-Triples），只抽取 TBox
+（类、属性、约束），支持结构校验、只读 SPARQL 查询与 RDF 导出。详情：
+
+- 实现方式（详细）：[docs/Ontology-Implementation-zh.md](docs/Ontology-Implementation-zh.md)
+- 使用与 REST API：[docs/Ontology-zh.md](docs/Ontology-zh.md)
+- 复现 Demo（含示例索引）：[docs/ReproduceDemo-zh.md](docs/ReproduceDemo-zh.md)
+
 ## 🎉 新闻
 - [2026.07]🎯[新功能]: 添加 Word 文档 **智能章节标题** 识别功能。
 - [2026.05]🎯[新功能]：**将 RagAnything 合并至 LightRAG**🎉。支持通过 **MinerU / Docling** 服务进行多模态内容解析与提取。
