@@ -1,0 +1,364 @@
+{
+  "ontology_iris": [
+    "http://example.org/ontology/asset"
+  ],
+  "imports": [],
+  "classes": [
+    {
+      "iri": "http://example.org/ontology/asset#Asset",
+      "label": "资产",
+      "labels": {
+        "zh": "资产"
+      },
+      "comment": "企业拥有或管理的资产。",
+      "parents": [],
+      "equivalent": [],
+      "disjoint_with": [],
+      "deprecated": false
+    },
+    {
+      "iri": "http://example.org/ontology/asset#Employee",
+      "label": "员工",
+      "labels": {
+        "zh": "员工"
+      },
+      "comment": null,
+      "parents": [],
+      "equivalent": [],
+      "disjoint_with": [],
+      "deprecated": false
+    },
+    {
+      "iri": "http://example.org/ontology/asset#Equipment",
+      "label": "设备",
+      "labels": {
+        "zh": "设备"
+      },
+      "comment": "具有独立功能的物理设备。",
+      "parents": [
+        "http://example.org/ontology/asset#Asset"
+      ],
+      "equivalent": [],
+      "disjoint_with": [],
+      "deprecated": false
+    },
+    {
+      "iri": "http://example.org/ontology/asset#EquipmentModel",
+      "label": "设备型号",
+      "labels": {
+        "zh": "设备型号"
+      },
+      "comment": null,
+      "parents": [],
+      "equivalent": [],
+      "disjoint_with": [],
+      "deprecated": false
+    },
+    {
+      "iri": "http://example.org/ontology/asset#Location",
+      "label": "位置",
+      "labels": {
+        "zh": "位置"
+      },
+      "comment": null,
+      "parents": [],
+      "equivalent": [],
+      "disjoint_with": [],
+      "deprecated": false
+    },
+    {
+      "iri": "http://example.org/ontology/asset#MaintenanceRecord",
+      "label": "维护记录",
+      "labels": {
+        "zh": "维护记录"
+      },
+      "comment": null,
+      "parents": [],
+      "equivalent": [],
+      "disjoint_with": [],
+      "deprecated": false
+    },
+    {
+      "iri": "http://example.org/ontology/asset#Supplier",
+      "label": "供应商",
+      "labels": {
+        "zh": "供应商"
+      },
+      "comment": null,
+      "parents": [],
+      "equivalent": [],
+      "disjoint_with": [],
+      "deprecated": false
+    }
+  ],
+  "properties": [
+    {
+      "iri": "http://example.org/ontology/asset#assetId",
+      "kind": "data",
+      "label": "资产编号",
+      "labels": {
+        "zh": "资产编号"
+      },
+      "comment": null,
+      "domain": [
+        "http://example.org/ontology/asset#Asset"
+      ],
+      "range": [
+        "http://www.w3.org/2001/XMLSchema#string"
+      ],
+      "sub_property_of": [],
+      "inverse_of": null,
+      "equivalent_property": [],
+      "characteristics": [],
+      "deprecated": false
+    },
+    {
+      "iri": "http://example.org/ontology/asset#description",
+      "kind": "data",
+      "label": "维护内容",
+      "labels": {
+        "zh": "维护内容"
+      },
+      "comment": null,
+      "domain": [
+        "http://example.org/ontology/asset#MaintenanceRecord"
+      ],
+      "range": [
+        "http://www.w3.org/2001/XMLSchema#string"
+      ],
+      "sub_property_of": [],
+      "inverse_of": null,
+      "equivalent_property": [],
+      "characteristics": [],
+      "deprecated": false
+    },
+    {
+      "iri": "http://example.org/ontology/asset#hasMaintenanceRecord",
+      "kind": "object",
+      "label": "维护记录",
+      "labels": {
+        "zh": "维护记录"
+      },
+      "comment": null,
+      "domain": [
+        "http://example.org/ontology/asset#Equipment"
+      ],
+      "range": [
+        "http://example.org/ontology/asset#MaintenanceRecord"
+      ],
+      "sub_property_of": [],
+      "inverse_of": null,
+      "equivalent_property": [],
+      "characteristics": [],
+      "deprecated": false
+    },
+    {
+      "iri": "http://example.org/ontology/asset#hasModel",
+      "kind": "object",
+      "label": "所属型号",
+      "labels": {
+        "zh": "所属型号"
+      },
+      "comment": null,
+      "domain": [
+        "http://example.org/ontology/asset#Equipment"
+      ],
+      "range": [
+        "http://example.org/ontology/asset#EquipmentModel"
+      ],
+      "sub_property_of": [],
+      "inverse_of": null,
+      "equivalent_property": [],
+      "characteristics": [],
+      "deprecated": false
+    },
+    {
+      "iri": "http://example.org/ontology/asset#locatedAt",
+      "kind": "object",
+      "label": "所在位置",
+      "labels": {
+        "zh": "所在位置"
+      },
+      "comment": null,
+      "domain": [
+        "http://example.org/ontology/asset#Equipment"
+      ],
+      "range": [
+        "http://example.org/ontology/asset#Location"
+      ],
+      "sub_property_of": [],
+      "inverse_of": null,
+      "equivalent_property": [],
+      "characteristics": [],
+      "deprecated": false
+    },
+    {
+      "iri": "http://example.org/ontology/asset#maintainedBy",
+      "kind": "object",
+      "label": "维护人员",
+      "labels": {
+        "zh": "维护人员"
+      },
+      "comment": null,
+      "domain": [
+        "http://example.org/ontology/asset#MaintenanceRecord"
+      ],
+      "range": [
+        "http://example.org/ontology/asset#Employee"
+      ],
+      "sub_property_of": [],
+      "inverse_of": null,
+      "equivalent_property": [],
+      "characteristics": [],
+      "deprecated": false
+    },
+    {
+      "iri": "http://example.org/ontology/asset#maintenanceDate",
+      "kind": "data",
+      "label": "维护日期",
+      "labels": {
+        "zh": "维护日期"
+      },
+      "comment": null,
+      "domain": [
+        "http://example.org/ontology/asset#MaintenanceRecord"
+      ],
+      "range": [
+        "http://www.w3.org/2001/XMLSchema#date"
+      ],
+      "sub_property_of": [],
+      "inverse_of": null,
+      "equivalent_property": [],
+      "characteristics": [],
+      "deprecated": false
+    },
+    {
+      "iri": "http://example.org/ontology/asset#manufacturedBy",
+      "kind": "object",
+      "label": "生产厂商",
+      "labels": {
+        "zh": "生产厂商"
+      },
+      "comment": null,
+      "domain": [
+        "http://example.org/ontology/asset#EquipmentModel"
+      ],
+      "range": [
+        "http://example.org/ontology/asset#Supplier"
+      ],
+      "sub_property_of": [],
+      "inverse_of": null,
+      "equivalent_property": [],
+      "characteristics": [],
+      "deprecated": false
+    },
+    {
+      "iri": "http://example.org/ontology/asset#modelName",
+      "kind": "data",
+      "label": "型号名称",
+      "labels": {
+        "zh": "型号名称"
+      },
+      "comment": null,
+      "domain": [
+        "http://example.org/ontology/asset#EquipmentModel"
+      ],
+      "range": [
+        "http://www.w3.org/2001/XMLSchema#string"
+      ],
+      "sub_property_of": [],
+      "inverse_of": null,
+      "equivalent_property": [],
+      "characteristics": [],
+      "deprecated": false
+    },
+    {
+      "iri": "http://example.org/ontology/asset#name",
+      "kind": "data",
+      "label": "名称",
+      "labels": {
+        "zh": "名称"
+      },
+      "comment": null,
+      "domain": [],
+      "range": [
+        "http://www.w3.org/2001/XMLSchema#string"
+      ],
+      "sub_property_of": [],
+      "inverse_of": null,
+      "equivalent_property": [],
+      "characteristics": [],
+      "deprecated": false
+    },
+    {
+      "iri": "http://example.org/ontology/asset#purchaseDate",
+      "kind": "data",
+      "label": "采购日期",
+      "labels": {
+        "zh": "采购日期"
+      },
+      "comment": null,
+      "domain": [
+        "http://example.org/ontology/asset#Asset"
+      ],
+      "range": [
+        "http://www.w3.org/2001/XMLSchema#date"
+      ],
+      "sub_property_of": [],
+      "inverse_of": null,
+      "equivalent_property": [],
+      "characteristics": [],
+      "deprecated": false
+    },
+    {
+      "iri": "http://example.org/ontology/asset#serialNumber",
+      "kind": "data",
+      "label": "序列号",
+      "labels": {
+        "zh": "序列号"
+      },
+      "comment": null,
+      "domain": [
+        "http://example.org/ontology/asset#Equipment"
+      ],
+      "range": [
+        "http://www.w3.org/2001/XMLSchema#string"
+      ],
+      "sub_property_of": [],
+      "inverse_of": null,
+      "equivalent_property": [],
+      "characteristics": [],
+      "deprecated": false
+    },
+    {
+      "iri": "http://example.org/ontology/asset#status",
+      "kind": "data",
+      "label": "资产状态",
+      "labels": {
+        "zh": "资产状态"
+      },
+      "comment": null,
+      "domain": [
+        "http://example.org/ontology/asset#Asset"
+      ],
+      "range": [
+        "http://www.w3.org/2001/XMLSchema#string"
+      ],
+      "sub_property_of": [],
+      "inverse_of": null,
+      "equivalent_property": [],
+      "characteristics": [],
+      "deprecated": false
+    }
+  ],
+  "constraints": [],
+  "stats": {
+    "classes": 7,
+    "object_properties": 5,
+    "data_properties": 8,
+    "annotation_properties": 0,
+    "properties": 13,
+    "constraints": 0,
+    "triples": 92
+  }
+}

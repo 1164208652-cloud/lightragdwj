@@ -1,0 +1,148 @@
+{
+  "ontology_iris": [
+    "http://example.com/onto"
+  ],
+  "imports": [],
+  "classes": [
+    {
+      "iri": "http://example.com/onto#Company",
+      "label": "公司",
+      "labels": {
+        "zh": "公司",
+        "en": "Company"
+      },
+      "comment": "A company",
+      "parents": [],
+      "equivalent": [],
+      "disjoint_with": [],
+      "deprecated": false
+    },
+    {
+      "iri": "http://example.com/onto#Site",
+      "label": "站点",
+      "labels": {
+        "zh": "站点"
+      },
+      "comment": null,
+      "parents": [
+        "http://example.com/onto#Company"
+      ],
+      "equivalent": [],
+      "disjoint_with": [],
+      "deprecated": false
+    },
+    {
+      "iri": "http://example.com/onto#Supplier",
+      "label": "供应商",
+      "labels": {
+        "zh": "供应商"
+      },
+      "comment": null,
+      "parents": [
+        "http://example.com/onto#Company"
+      ],
+      "equivalent": [],
+      "disjoint_with": [],
+      "deprecated": false
+    },
+    {
+      "iri": "http://example.com/onto#Unlabeled",
+      "label": "Unlabeled",
+      "labels": {},
+      "comment": null,
+      "parents": [],
+      "equivalent": [],
+      "disjoint_with": [],
+      "deprecated": false
+    }
+  ],
+  "properties": [
+    {
+      "iri": "http://example.com/onto#hasSite",
+      "kind": "object",
+      "label": "有站点",
+      "labels": {
+        "zh": "有站点"
+      },
+      "comment": null,
+      "domain": [
+        "http://example.com/onto#Company"
+      ],
+      "range": [
+        "http://example.com/onto#Site"
+      ],
+      "sub_property_of": [],
+      "inverse_of": null,
+      "equivalent_property": [],
+      "characteristics": [],
+      "deprecated": false
+    },
+    {
+      "iri": "http://example.com/onto#siteCode",
+      "kind": "data",
+      "label": "站点编号",
+      "labels": {
+        "zh": "站点编号"
+      },
+      "comment": null,
+      "domain": [
+        "http://example.com/onto#Site"
+      ],
+      "range": [
+        "http://www.w3.org/2001/XMLSchema#string"
+      ],
+      "sub_property_of": [],
+      "inverse_of": null,
+      "equivalent_property": [],
+      "characteristics": [],
+      "deprecated": false
+    },
+    {
+      "iri": "http://example.com/onto#supplies",
+      "kind": "object",
+      "label": "供应",
+      "labels": {
+        "zh": "供应"
+      },
+      "comment": null,
+      "domain": [
+        "http://example.com/onto#Supplier"
+      ],
+      "range": [
+        "http://example.com/onto#Company"
+      ],
+      "sub_property_of": [],
+      "inverse_of": null,
+      "equivalent_property": [],
+      "characteristics": [
+        "transitive"
+      ],
+      "deprecated": false
+    }
+  ],
+  "constraints": [
+    {
+      "class": "http://example.com/onto#Company",
+      "property": "http://example.com/onto#hasSite",
+      "kind": "minCardinality",
+      "value": 1,
+      "on_class": null
+    },
+    {
+      "class": "http://example.com/onto#Supplier",
+      "property": "http://example.com/onto#supplies",
+      "kind": "some",
+      "value": "http://example.com/onto#Company",
+      "on_class": null
+    }
+  ],
+  "stats": {
+    "classes": 4,
+    "object_properties": 2,
+    "data_properties": 1,
+    "annotation_properties": 0,
+    "properties": 3,
+    "constraints": 2,
+    "triples": 35
+  }
+}

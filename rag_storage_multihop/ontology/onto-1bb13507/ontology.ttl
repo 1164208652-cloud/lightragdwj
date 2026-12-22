@@ -1,0 +1,47 @@
+@prefix : <http://example.com/onto#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://example.com/onto> a owl:Ontology ;
+    rdfs:label "Demo Supply Ontology"@en .
+
+:Unlabeled a owl:Class .
+
+:siteCode a owl:DatatypeProperty ;
+    rdfs:label "站点编号"@zh ;
+    rdfs:domain :Site ;
+    rdfs:range xsd:string .
+
+:Supplier a owl:Class ;
+    rdfs:label "供应商"@zh ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :supplies ;
+            owl:someValuesFrom :Company ],
+        :Company .
+
+:hasSite a owl:ObjectProperty ;
+    rdfs:label "有站点"@zh ;
+    rdfs:domain :Company ;
+    rdfs:range :Site .
+
+:supplies a owl:ObjectProperty,
+        owl:TransitiveProperty ;
+    rdfs:label "供应"@zh ;
+    rdfs:domain :Supplier ;
+    rdfs:range :Company .
+
+:Site a owl:Class ;
+    rdfs:label "站点"@zh ;
+    rdfs:subClassOf :Company ;
+    skos:altLabel "基站" .
+
+:Company a owl:Class ;
+    rdfs:label "Company"@en,
+        "公司"@zh ;
+    rdfs:comment "A company" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:minCardinality 1 ;
+            owl:onProperty :hasSite ] .
+

@@ -1,0 +1,123 @@
+@prefix : <http://example.org/ontology/asset#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://example.org/ontology/asset> a owl:Ontology ;
+    rdfs:label "Enterprise Asset Ontology"@en,
+        "企业设备资产管理本体"@zh ;
+    rdfs:comment "An ontology for enterprise asset management."@en ;
+    owl:versionInfo "1.0.0" .
+
+:assetId a owl:DatatypeProperty ;
+    rdfs:label "资产编号"@zh ;
+    rdfs:domain :Asset ;
+    rdfs:range xsd:string .
+
+:description a owl:DatatypeProperty ;
+    rdfs:label "维护内容"@zh ;
+    rdfs:domain :MaintenanceRecord ;
+    rdfs:range xsd:string .
+
+:equipment_001 a :Equipment ;
+    :assetId "ASSET-001" ;
+    :hasMaintenanceRecord :maintenance_001 ;
+    :hasModel :model_001 ;
+    :locatedAt :location_001 ;
+    :serialNumber "SN-2026-001" ;
+    :status "active" .
+
+:hasMaintenanceRecord a owl:ObjectProperty ;
+    rdfs:label "维护记录"@zh ;
+    rdfs:domain :Equipment ;
+    rdfs:range :MaintenanceRecord .
+
+:hasModel a owl:ObjectProperty ;
+    rdfs:label "所属型号"@zh ;
+    rdfs:domain :Equipment ;
+    rdfs:range :EquipmentModel ;
+    owl:cardinality "1" .
+
+:locatedAt a owl:ObjectProperty ;
+    rdfs:label "所在位置"@zh ;
+    rdfs:domain :Equipment ;
+    rdfs:range :Location ;
+    owl:cardinality "1" .
+
+:maintainedBy a owl:ObjectProperty ;
+    rdfs:label "维护人员"@zh ;
+    rdfs:domain :MaintenanceRecord ;
+    rdfs:range :Employee .
+
+:maintenanceDate a owl:DatatypeProperty ;
+    rdfs:label "维护日期"@zh ;
+    rdfs:domain :MaintenanceRecord ;
+    rdfs:range xsd:date .
+
+:manufacturedBy a owl:ObjectProperty ;
+    rdfs:label "生产厂商"@zh ;
+    rdfs:domain :EquipmentModel ;
+    rdfs:range :Supplier .
+
+:modelName a owl:DatatypeProperty ;
+    rdfs:label "型号名称"@zh ;
+    rdfs:domain :EquipmentModel ;
+    rdfs:range xsd:string .
+
+:name a owl:DatatypeProperty ;
+    rdfs:label "名称"@zh ;
+    rdfs:range xsd:string .
+
+:purchaseDate a owl:DatatypeProperty ;
+    rdfs:label "采购日期"@zh ;
+    rdfs:domain :Asset ;
+    rdfs:range xsd:date .
+
+:serialNumber a owl:DatatypeProperty ;
+    rdfs:label "序列号"@zh ;
+    rdfs:domain :Equipment ;
+    rdfs:range xsd:string .
+
+:status a owl:DatatypeProperty ;
+    rdfs:label "资产状态"@zh ;
+    rdfs:domain :Asset ;
+    rdfs:range xsd:string .
+
+:Employee a owl:Class ;
+    rdfs:label "员工"@zh .
+
+:location_001 a :Location ;
+    :name "Data Center A" .
+
+:maintenance_001 a :MaintenanceRecord ;
+    :description "Routine server maintenance"@en ;
+    :maintenanceDate "2026-06-15"^^xsd:date .
+
+:model_001 a :EquipmentModel ;
+    :manufacturedBy :supplier_001 ;
+    :modelName "Server-X100" .
+
+:supplier_001 a :Supplier ;
+    :name "Example Technology Ltd." .
+
+:Location a owl:Class ;
+    rdfs:label "位置"@zh .
+
+:Supplier a owl:Class ;
+    rdfs:label "供应商"@zh .
+
+:Asset a owl:Class ;
+    rdfs:label "资产"@zh ;
+    rdfs:comment "企业拥有或管理的资产。"@zh .
+
+:EquipmentModel a owl:Class ;
+    rdfs:label "设备型号"@zh .
+
+:Equipment a owl:Class ;
+    rdfs:label "设备"@zh ;
+    rdfs:comment "具有独立功能的物理设备。"@zh ;
+    rdfs:subClassOf :Asset .
+
+:MaintenanceRecord a owl:Class ;
+    rdfs:label "维护记录"@zh .
+

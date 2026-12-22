@@ -1,0 +1,1163 @@
+{
+  "d6": {
+    "status": "processed",
+    "content_summary": "澄明医疗专注于体外诊断试剂研发，总部位于苏州。公司2024年推出新一代化学发光检测平台，主要应用于肿瘤标志物筛查，与半导体行业没有业务往来。",
+    "content_length": 70,
+    "created_at": "2026-10-13T03:18:14.826527+00:00",
+    "updated_at": "2026-10-13T03:19:14.985000+00:00",
+    "file_path": "澄明医疗.md",
+    "track_id": "insert_20261013_111814_e8e40924",
+    "content_hash": "7c754abe47a24b7e901194456855a3a0",
+    "metadata": {
+      "parse_start_time": 1791861494,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1791861495,
+      "analyzing_stage_skipped": true,
+      "kg_write_state": "graph_mutation_started",
+      "process_start_time": 1791861534,
+      "process_end_time": 1791861554,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "d6-chunk-000"
+    ]
+  },
+  "d7": {
+    "status": "processed",
+    "content_summary": "南岭文旅经营山地度假景区，在华南地区运营三个滑雪场和两个温泉度假村。公司2024年客流同比增长两成，收入主要来自门票与住宿。",
+    "content_length": 62,
+    "created_at": "2026-10-13T03:18:14.826528+00:00",
+    "updated_at": "2026-10-13T03:20:03.418651+00:00",
+    "file_path": "南岭文旅.md",
+    "track_id": "insert_20261013_111814_e8e40924",
+    "content_hash": "06a6f346ffec199d79c53d8191ec8959",
+    "metadata": {
+      "parse_start_time": 1791861494,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1791861495,
+      "analyzing_stage_skipped": true,
+      "kg_write_state": "graph_mutation_started",
+      "process_start_time": 1791861554,
+      "process_end_time": 1791861603,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "d7-chunk-000"
+    ]
+  },
+  "d2": {
+    "status": "processed",
+    "content_summary": "华东智算中心位于合肥高新技术产业开发区，由云枢科技负责运营，一期算力规模为3000 PFlops。中心采购的AI训练芯片主要来自星曜半导体。2024年，华东智算中心启动二期扩容，但由于芯片交付延迟，扩容计划被迫推迟。",
+    "content_length": 108,
+    "created_at": "2026-10-13T03:18:14.826518+00:00",
+    "updated_at": "2026-10-13T03:19:51.605237+00:00",
+    "file_path": "华东智算中心.md",
+    "track_id": "insert_20261013_111814_e8e40924",
+    "content_hash": "7aa57c0e58eb033da524ea6145d33452",
+    "metadata": {
+      "parse_start_time": 1791861494,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1791861494,
+      "analyzing_stage_skipped": true,
+      "kg_write_state": "graph_mutation_started",
+      "process_start_time": 1791861495,
+      "process_end_time": 1791861591,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "d2-chunk-000"
+    ]
+  },
+  "d5": {
+    "status": "processed",
+    "content_summary": "长鑫存储是国内存储芯片厂商，其HBM2E产品主要用于AI加速卡。为满足星曜半导体的订单需求，长鑫存储于2024年扩建了位于合肥二厂的HBM2E产线，产能提升明显。",
+    "content_length": 81,
+    "created_at": "2026-10-13T03:18:14.826525+00:00",
+    "updated_at": "2026-10-13T03:20:12.930581+00:00",
+    "file_path": "长鑫存储.md",
+    "track_id": "insert_20261013_111814_e8e40924",
+    "content_hash": "d2cf8bed9c9bccfa3e2a39ccc9d58bdc",
+    "metadata": {
+      "parse_start_time": 1791861494,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1791861494,
+      "analyzing_stage_skipped": true,
+      "kg_write_state": "graph_mutation_started",
+      "process_start_time": 1791861525,
+      "process_end_time": 1791861612,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "d5-chunk-000"
+    ]
+  },
+  "d3": {
+    "status": "processed",
+    "content_summary": "星曜半导体总部位于无锡，主打产品是曜光系列AI训练芯片，主要客户包括云枢科技等算力运营商。曜光芯片的晶圆代工由中芯集成承担，所需的高带宽内存HBM则由长鑫存储供应。",
+    "content_length": 82,
+    "created_at": "2026-10-13T03:18:14.826522+00:00",
+    "updated_at": "2026-10-13T03:18:40.876051+00:00",
+    "file_path": "星曜半导体.md",
+    "track_id": "insert_20261013_111814_e8e40924",
+    "content_hash": "06a2bdbeab21fb6f891e128a5603b770",
+    "metadata": {
+      "parse_start_time": 1791861494,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1791861494,
+      "analyzing_stage_skipped": true,
+      "kg_write_state": "graph_mutation_started",
+      "process_start_time": 1791861495,
+      "process_end_time": 1791861520,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "d3-chunk-000"
+    ]
+  },
+  "d4": {
+    "status": "processed",
+    "content_summary": "中芯集成是一家晶圆代工企业。2024年，中芯集成在承接曜光系列AI芯片的代工订单时，遭遇了5纳米制程良率爬坡问题，导致芯片交付进度延迟，影响了多家客户的产品节奏。",
+    "content_length": 81,
+    "created_at": "2026-10-13T03:18:14.826524+00:00",
+    "updated_at": "2026-10-13T03:18:54.642706+00:00",
+    "file_path": "中芯集成.md",
+    "track_id": "insert_20261013_111814_e8e40924",
+    "content_hash": "58fd6a47e422e0afca1c1e6d28355ee0",
+    "metadata": {
+      "parse_start_time": 1791861494,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1791861494,
+      "analyzing_stage_skipped": true,
+      "kg_write_state": "graph_mutation_started",
+      "process_start_time": 1791861520,
+      "process_end_time": 1791861534,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "d4-chunk-000"
+    ]
+  },
+  "d1": {
+    "status": "processed",
+    "content_summary": "云枢科技成立于2015年，总部位于合肥，首席执行官是陈砚。公司主营智算中心的建设与运营，是华东地区规模较大的算力服务商。2023年，云枢科技投资建成华东智算中心，并负责其日常运营。",
+    "content_length": 90,
+    "created_at": "2026-10-13T03:18:14.826510+00:00",
+    "updated_at": "2026-10-13T03:18:45.929227+00:00",
+    "file_path": "云枢科技.md",
+    "track_id": "insert_20261013_111814_e8e40924",
+    "content_hash": "809f85f1dcd62bece812b14c72646398",
+    "metadata": {
+      "parse_start_time": 1791861494,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1791861494,
+      "analyzing_stage_skipped": true,
+      "kg_write_state": "graph_mutation_started",
+      "process_start_time": 1791861495,
+      "process_end_time": 1791861525,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "d1-chunk-000"
+    ]
+  },
+  "d8": {
+    "status": "processed",
+    "content_summary": "城市风速预报系统的准确性依赖气象雷达与数值模式。研究表明，建筑物密度会显著影响近地面风速分布，从而影响预报精度。",
+    "content_length": 56,
+    "created_at": "2026-10-13T03:18:14.826530+00:00",
+    "updated_at": "2026-10-13T03:20:15.198350+00:00",
+    "file_path": "城市风速预报.md",
+    "track_id": "insert_20261013_111814_e8e40924",
+    "content_hash": "304b59aeeba27461db6dfad50d5a0ba1",
+    "metadata": {
+      "parse_start_time": 1791861494,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1791861495,
+      "analyzing_stage_skipped": true,
+      "kg_write_state": "graph_mutation_started",
+      "process_start_time": 1791861591,
+      "process_end_time": 1791861615,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "d8-chunk-000"
+    ]
+  },
+  "x0027": {
+    "status": "processed",
+    "content_summary": "烟台酒店餐饮行业服务商名录（第28期）：烟台昌瑞丰工贸主营连锁商务酒店，2019年与华北联运仓储签订2448万元的运输服务合同，在烟台设有5个经营网点。烟台泰瑞丰实业主营连锁商务酒店，2020年与西北联运仓储签订2485万元的运输服务合同，在烟台设有1个经营网点。烟台丰瑞丰供应链主营连锁商务酒店，2021年与东北联运仓储签订2522万元的运输服务合同，在烟台设有2个经营网点。烟台瑞瑞丰制造主营连锁商务酒店，2022年与华中联运仓储签订2559万元的运输服务合同，在烟台设有3个经营网点。烟台康瑞丰...",
+    "content_length": 694,
+    "created_at": "2026-10-13T03:29:59.344539+00:00",
+    "updated_at": "2026-10-13T03:45:54.507009+00:00",
+    "file_path": "酒店餐饮-0027.md",
+    "track_id": "insert_20261013_112959_6bf70529",
+    "content_hash": "4de5f1506f0368fe253b6d11a2838be3",
+    "metadata": {
+      "parse_start_time": 1791862199,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1791862734,
+      "analyzing_stage_skipped": true,
+      "kg_write_state": "graph_mutation_started",
+      "process_start_time": 1791863009,
+      "process_end_time": 1791863154,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "x0027-chunk-000"
+    ]
+  },
+  "x0008": {
+    "status": "processed",
+    "content_summary": "潍坊汽车零部件行业服务商名录（第9期）：潍坊昌润昌供应链主营轻量化结构件，2022年与华中联运仓储签订4412万元的运输服务合同，在潍坊设有2个经营网点。潍坊泰润昌制造主营轻量化结构件，2023年与东南联运仓储签订4449万元的运输服务合同，在潍坊设有3个经营网点。潍坊丰润昌产业主营轻量化结构件，2017年与华南联运仓储签订4486万元的运输服务合同，在潍坊设有4个经营网点。潍坊瑞润昌工贸主营轻量化结构件，2018年与西南联运仓储签订4523万元的运输服务合同，在潍坊设有5个经营网点。潍坊康润昌...",
+    "content_length": 695,
+    "created_at": "2026-10-13T03:29:59.344512+00:00",
+    "updated_at": "2026-10-13T03:35:15.157342+00:00",
+    "file_path": "汽车零部件-0008.md",
+    "track_id": "insert_20261013_112959_6bf70529",
+    "content_hash": "36cd89ae650a9a0f09dc98c9d3826cd5",
+    "metadata": {
+      "parse_start_time": 1791862199,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1791862199,
+      "analyzing_stage_skipped": true,
+      "kg_write_state": "graph_mutation_started",
+      "process_start_time": 1791862398,
+      "process_end_time": 1791862515,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "x0008-chunk-000"
+    ]
+  },
+  "x0003": {
+    "status": "processed",
+    "content_summary": "常州家居建材行业服务商名录（第4期）：常州昌瑞昌供应链主营定制橱柜，2018年与西南联运仓储签订2192万元的运输服务合同，在常州设有2个经营网点。常州泰瑞昌制造主营定制橱柜，2019年与华北联运仓储签订2229万元的运输服务合同，在常州设有3个经营网点。常州丰瑞昌产业主营定制橱柜，2020年与西北联运仓储签订2266万元的运输服务合同，在常州设有4个经营网点。常州瑞瑞昌工贸主营定制橱柜，2021年与东北联运仓储签订2303万元的运输服务合同，在常州设有5个经营网点。常州康瑞昌实业主营定制橱柜，...",
+    "content_length": 670,
+    "created_at": "2026-10-13T03:29:59.344499+00:00",
+    "updated_at": "2026-10-13T03:31:55.891954+00:00",
+    "file_path": "家居建材-0003.md",
+    "track_id": "insert_20261013_112959_6bf70529",
+    "content_hash": "0fac4b8207b29e49b74f3e5abe299a9f",
+    "metadata": {
+      "parse_start_time": 1791862199,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1791862199,
+      "analyzing_stage_skipped": true,
+      "kg_write_state": "graph_mutation_started",
+      "process_start_time": 1791862264,
+      "process_end_time": 1791862315,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "x0003-chunk-000"
+    ]
+  },
+  "x0023": {
+    "status": "processed",
+    "content_summary": "常州家居建材行业服务商名录（第24期）：常州昌宏泰供应链主营定制橱柜，2020年与西北联运仓储签订5872万元的运输服务合同，在常州设有2个经营网点。常州泰宏泰制造主营定制橱柜，2021年与东北联运仓储签订5909万元的运输服务合同，在常州设有3个经营网点。常州丰宏泰产业主营定制橱柜，2022年与华中联运仓储签订5946万元的运输服务合同，在常州设有4个经营网点。常州瑞宏泰工贸主营定制橱柜，2023年与东南联运仓储签订5983万元的运输服务合同，在常州设有5个经营网点。常州康宏泰实业主营定制橱柜...",
+    "content_length": 668,
+    "created_at": "2026-10-13T03:29:59.344533+00:00",
+    "updated_at": "2026-10-13T03:43:13.629593+00:00",
+    "file_path": "家居建材-0023.md",
+    "track_id": "insert_20261013_112959_6bf70529",
+    "content_hash": "a1b571e875f067678eb15f8ce528c81e",
+    "metadata": {
+      "parse_start_time": 1791862199,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1791862591,
+      "analyzing_stage_skipped": true,
+      "kg_write_state": "graph_mutation_started",
+      "process_start_time": 1791862893,
+      "process_end_time": 1791862993,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "x0023-chunk-000"
+    ]
+  },
+  "x0002": {
+    "status": "processed",
+    "content_summary": "泉州医药流通行业服务商名录（第3期）：泉州昌丰昌工贸主营冷链药品配送，2020年与西北联运仓储签订1748万元的运输服务合同，在泉州设有5个经营网点。泉州泰丰昌实业主营冷链药品配送，2021年与东北联运仓储签订1785万元的运输服务合同，在泉州设有1个经营网点。泉州丰丰昌供应链主营冷链药品配送，2022年与华中联运仓储签订1822万元的运输服务合同，在泉州设有2个经营网点。泉州瑞丰昌制造主营冷链药品配送，2023年与东南联运仓储签订1859万元的运输服务合同，在泉州设有3个经营网点。泉州康丰昌产...",
+    "content_length": 693,
+    "created_at": "2026-10-13T03:29:59.344497+00:00",
+    "updated_at": "2026-10-13T03:31:04.134572+00:00",
+    "file_path": "医药流通-0002.md",
+    "track_id": "insert_20261013_112959_6bf70529",
+    "content_hash": "e0c5583a79a45bdfd60a799c90f39697",
+    "metadata": {
+      "parse_start_time": 1791862199,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1791862199,
+      "analyzing_stage_skipped": true,
+      "kg_write_state": "graph_mutation_started",
+      "process_start_time": 1791862199,
+      "process_end_time": 1791862264,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "x0002-chunk-000"
+    ]
+  },
+  "x0026": {
+    "status": "processed",
+    "content_summary": "东莞环保水务行业服务商名录（第27期）：东莞昌丰丰制造主营工业废水处理设备，2021年与东北联运仓储签订2004万元的运输服务合同，在东莞设有3个经营网点。东莞泰丰丰产业主营工业废水处理设备，2022年与华中联运仓储签订2041万元的运输服务合同，在东莞设有4个经营网点。东莞丰丰丰工贸主营工业废水处理设备，2023年与东南联运仓储签订2078万元的运输服务合同，在东莞设有5个经营网点。东莞瑞丰丰实业主营工业废水处理设备，2017年与华南联运仓储签订2115万元的运输服务合同，在东莞设有1个经营网...",
+    "content_length": 718,
+    "created_at": "2026-10-13T03:29:59.344538+00:00",
+    "updated_at": "2026-10-13T03:44:05.815732+00:00",
+    "file_path": "环保水务-0026.md",
+    "track_id": "insert_20261013_112959_6bf70529",
+    "content_hash": "d444cafe4e87bec8f42ff2b46734180a",
+    "metadata": {
+      "parse_start_time": 1791862199,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1791862691,
+      "analyzing_stage_skipped": true,
+      "kg_write_state": "graph_mutation_started",
+      "process_start_time": 1791862993,
+      "process_end_time": 1791863045,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "x0026-chunk-000"
+    ]
+  },
+  "x0004": {
+    "status": "processed",
+    "content_summary": "徐州农业机械行业服务商名录（第5期）：徐州昌康昌产业主营小型收割机，2023年与东南联运仓储签订2636万元的运输服务合同，在徐州设有4个经营网点。徐州泰康昌工贸主营小型收割机，2017年与华南联运仓储签订2673万元的运输服务合同，在徐州设有5个经营网点。徐州丰康昌实业主营小型收割机，2018年与西南联运仓储签订2710万元的运输服务合同，在徐州设有1个经营网点。徐州瑞康昌供应链主营小型收割机，2019年与华北联运仓储签订2747万元的运输服务合同，在徐州设有2个经营网点。徐州康康昌制造主营小...",
+    "content_length": 681,
+    "created_at": "2026-10-13T03:29:59.344501+00:00",
+    "updated_at": "2026-10-13T03:33:18.955126+00:00",
+    "file_path": "农业机械-0004.md",
+    "track_id": "insert_20261013_112959_6bf70529",
+    "content_hash": "ce645eb8cef9465386cd983c274a9acf",
+    "metadata": {
+      "parse_start_time": 1791862199,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1791862199,
+      "analyzing_stage_skipped": true,
+      "kg_write_state": "graph_mutation_started",
+      "process_start_time": 1791862287,
+      "process_end_time": 1791862398,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "x0004-chunk-000"
+    ]
+  },
+  "x0028": {
+    "status": "processed",
+    "content_summary": "潍坊汽车零部件行业服务商名录（第29期）：潍坊昌康丰供应链主营轻量化结构件，2017年与华南联运仓储签订2892万元的运输服务合同，在潍坊设有2个经营网点。潍坊泰康丰制造主营轻量化结构件，2018年与西南联运仓储签订2929万元的运输服务合同，在潍坊设有3个经营网点。潍坊丰康丰产业主营轻量化结构件，2019年与华北联运仓储签订2966万元的运输服务合同，在潍坊设有4个经营网点。潍坊瑞康丰工贸主营轻量化结构件，2020年与西北联运仓储签订3003万元的运输服务合同，在潍坊设有5个经营网点。潍坊康康...",
+    "content_length": 696,
+    "created_at": "2026-10-13T03:29:59.344541+00:00",
+    "updated_at": "2026-10-13T03:44:34.504572+00:00",
+    "file_path": "汽车零部件-0028.md",
+    "track_id": "insert_20261013_112959_6bf70529",
+    "content_hash": "078c9e475cd2a09fc02cb02946a36e8c",
+    "metadata": {
+      "parse_start_time": 1791862199,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1791862755,
+      "analyzing_stage_skipped": true,
+      "kg_write_state": "graph_mutation_started",
+      "process_start_time": 1791863025,
+      "process_end_time": 1791863074,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "x0028-chunk-000"
+    ]
+  },
+  "x0010": {
+    "status": "processed",
+    "content_summary": "宁波食品加工行业服务商名录（第11期）：宁波昌锦昌实业主营预制菜与冷链配送，2018年与西南联运仓储签订5300万元的运输服务合同，在宁波设有1个经营网点。宁波泰锦昌供应链主营预制菜与冷链配送，2019年与华北联运仓储签订5337万元的运输服务合同，在宁波设有2个经营网点。宁波丰锦昌制造主营预制菜与冷链配送，2020年与西北联运仓储签订5374万元的运输服务合同，在宁波设有3个经营网点。宁波瑞锦昌产业主营预制菜与冷链配送，2021年与东北联运仓储签订5411万元的运输服务合同，在宁波设有4个经营...",
+    "content_length": 719,
+    "created_at": "2026-10-13T03:29:59.344515+00:00",
+    "updated_at": "2026-10-13T03:36:31.020812+00:00",
+    "file_path": "食品加工-0010.md",
+    "track_id": "insert_20261013_112959_6bf70529",
+    "content_hash": "fe0591e84a9b6747794a0cc5737c51ef",
+    "metadata": {
+      "parse_start_time": 1791862199,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1791862199,
+      "analyzing_stage_skipped": true,
+      "kg_write_state": "graph_mutation_started",
+      "process_start_time": 1791862500,
+      "process_end_time": 1791862591,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "x0010-chunk-000"
+    ]
+  },
+  "x0001": {
+    "status": "processed",
+    "content_summary": "佛山纺织服装行业服务商名录（第2期）：佛山昌泰昌制造主营功能性面料，2022年与华中联运仓储签订1304万元的运输服务合同，在佛山设有3个经营网点。佛山泰泰昌产业主营功能性面料，2023年与东南联运仓储签订1341万元的运输服务合同，在佛山设有4个经营网点。佛山丰泰昌工贸主营功能性面料，2017年与华南联运仓储签订1378万元的运输服务合同，在佛山设有5个经营网点。佛山瑞泰昌实业主营功能性面料，2018年与西南联运仓储签订1415万元的运输服务合同，在佛山设有1个经营网点。佛山康泰昌供应链主营功...",
+    "content_length": 681,
+    "created_at": "2026-10-13T03:29:59.344496+00:00",
+    "updated_at": "2026-10-13T03:31:34.824912+00:00",
+    "file_path": "纺织服装-0001.md",
+    "track_id": "insert_20261013_112959_6bf70529",
+    "content_hash": "f9ee4f4ca71e04aac5189e50c010aa6f",
+    "metadata": {
+      "parse_start_time": 1791862199,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1791862199,
+      "analyzing_stage_skipped": true,
+      "kg_write_state": "graph_mutation_started",
+      "process_start_time": 1791862199,
+      "process_end_time": 1791862294,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "x0001-chunk-000"
+    ]
+  },
+  "x0015": {
+    "status": "processed",
+    "content_summary": "温州物流仓储行业服务商名录（第16期）：温州昌瑞泰实业主营智能分拣线，2022年与华中联运仓储签订2320万元的运输服务合同，在温州设有1个经营网点。温州泰瑞泰供应链主营智能分拣线，2023年与东南联运仓储签订2357万元的运输服务合同，在温州设有2个经营网点。温州丰瑞泰制造主营智能分拣线，2017年与华南联运仓储签订2394万元的运输服务合同，在温州设有3个经营网点。温州瑞瑞泰产业主营智能分拣线，2018年与西南联运仓储签订2431万元的运输服务合同，在温州设有4个经营网点。温州康瑞泰工贸主营...",
+    "content_length": 683,
+    "created_at": "2026-10-13T03:29:59.344522+00:00",
+    "updated_at": "2026-10-13T03:38:11.654556+00:00",
+    "file_path": "物流仓储-0015.md",
+    "track_id": "insert_20261013_112959_6bf70529",
+    "content_hash": "99c221713d7aac4f3013566c7920fafb",
+    "metadata": {
+      "parse_start_time": 1791862199,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1791862315,
+      "analyzing_stage_skipped": true,
+      "kg_write_state": "graph_mutation_started",
+      "process_start_time": 1791862598,
+      "process_end_time": 1791862691,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "x0015-chunk-000"
+    ]
+  },
+  "x0017": {
+    "status": "processed",
+    "content_summary": "烟台酒店餐饮行业服务商名录（第18期）：烟台昌盛泰工贸主营连锁商务酒店，2018年与西南联运仓储签订3208万元的运输服务合同，在烟台设有5个经营网点。烟台泰盛泰实业主营连锁商务酒店，2019年与华北联运仓储签订3245万元的运输服务合同，在烟台设有1个经营网点。烟台丰盛泰供应链主营连锁商务酒店，2020年与西北联运仓储签订3282万元的运输服务合同，在烟台设有2个经营网点。烟台瑞盛泰制造主营连锁商务酒店，2021年与东北联运仓储签订3319万元的运输服务合同，在烟台设有3个经营网点。烟台康盛泰...",
+    "content_length": 694,
+    "created_at": "2026-10-13T03:29:59.344525+00:00",
+    "updated_at": "2026-10-13T03:40:57.018125+00:00",
+    "file_path": "酒店餐饮-0017.md",
+    "track_id": "insert_20261013_112959_6bf70529",
+    "content_hash": "0982839d836bd365450363cbe420bbe8",
+    "metadata": {
+      "parse_start_time": 1791862199,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1791862398,
+      "analyzing_stage_skipped": true,
+      "kg_write_state": "graph_mutation_started",
+      "process_start_time": 1791862691,
+      "process_end_time": 1791862857,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "x0017-chunk-000"
+    ]
+  },
+  "x0029": {
+    "status": "processed",
+    "content_summary": "洛阳包装印刷行业服务商名录（第30期）：洛阳昌盛丰产业主营纸浆模塑制品，2022年与华中联运仓储签订3336万元的运输服务合同，在洛阳设有4个经营网点。洛阳泰盛丰工贸主营纸浆模塑制品，2023年与东南联运仓储签订3373万元的运输服务合同，在洛阳设有5个经营网点。洛阳丰盛丰实业主营纸浆模塑制品，2017年与华南联运仓储签订3410万元的运输服务合同，在洛阳设有1个经营网点。洛阳瑞盛丰供应链主营纸浆模塑制品，2018年与西南联运仓储签订3447万元的运输服务合同，在洛阳设有2个经营网点。洛阳康盛丰...",
+    "content_length": 694,
+    "created_at": "2026-10-13T03:29:59.344542+00:00",
+    "updated_at": "2026-10-13T03:45:54.116506+00:00",
+    "file_path": "包装印刷-0029.md",
+    "track_id": "insert_20261013_112959_6bf70529",
+    "content_hash": "93a9a9a6acaf097677973504c9cd123a",
+    "metadata": {
+      "parse_start_time": 1791862199,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1791862819,
+      "analyzing_stage_skipped": true,
+      "kg_write_state": "graph_mutation_started",
+      "process_start_time": 1791863045,
+      "process_end_time": 1791863154,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "x0029-chunk-000"
+    ]
+  },
+  "x0019": {
+    "status": "processed",
+    "content_summary": "洛阳包装印刷行业服务商名录（第20期）：洛阳昌恒泰产业主营纸浆模塑制品，2021年与东北联运仓储签订4096万元的运输服务合同，在洛阳设有4个经营网点。洛阳泰恒泰工贸主营纸浆模塑制品，2022年与华中联运仓储签订4133万元的运输服务合同，在洛阳设有5个经营网点。洛阳丰恒泰实业主营纸浆模塑制品，2023年与东南联运仓储签订4170万元的运输服务合同，在洛阳设有1个经营网点。洛阳瑞恒泰供应链主营纸浆模塑制品，2017年与华南联运仓储签订4207万元的运输服务合同，在洛阳设有2个经营网点。洛阳康恒泰...",
+    "content_length": 694,
+    "created_at": "2026-10-13T03:29:59.344527+00:00",
+    "updated_at": "2026-10-13T03:40:19.410976+00:00",
+    "file_path": "包装印刷-0019.md",
+    "track_id": "insert_20261013_112959_6bf70529",
+    "content_hash": "351be7a58b6fa42fb8e7c58eecb7368c",
+    "metadata": {
+      "parse_start_time": 1791862199,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1791862500,
+      "analyzing_stage_skipped": true,
+      "kg_write_state": "graph_mutation_started",
+      "process_start_time": 1791862755,
+      "process_end_time": 1791862819,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "x0019-chunk-000"
+    ]
+  },
+  "x0009": {
+    "status": "processed",
+    "content_summary": "洛阳包装印刷行业服务商名录（第10期）：洛阳昌铭昌产业主营纸浆模塑制品，2020年与西北联运仓储签订4856万元的运输服务合同，在洛阳设有4个经营网点。洛阳泰铭昌工贸主营纸浆模塑制品，2021年与东北联运仓储签订4893万元的运输服务合同，在洛阳设有5个经营网点。洛阳丰铭昌实业主营纸浆模塑制品，2022年与华中联运仓储签订4930万元的运输服务合同，在洛阳设有1个经营网点。洛阳瑞铭昌供应链主营纸浆模塑制品，2023年与东南联运仓储签订4967万元的运输服务合同，在洛阳设有2个经营网点。洛阳康铭昌...",
+    "content_length": 694,
+    "created_at": "2026-10-13T03:29:59.344513+00:00",
+    "updated_at": "2026-10-13T03:35:00.198674+00:00",
+    "file_path": "包装印刷-0009.md",
+    "track_id": "insert_20261013_112959_6bf70529",
+    "content_hash": "a7e183c089308323fd89418cd9134752",
+    "metadata": {
+      "parse_start_time": 1791862199,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1791862199,
+      "analyzing_stage_skipped": true,
+      "kg_write_state": "graph_mutation_started",
+      "process_start_time": 1791862414,
+      "process_end_time": 1791862500,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "x0009-chunk-000"
+    ]
+  },
+  "x0013": {
+    "status": "processed",
+    "content_summary": "常州家居建材行业服务商名录（第14期）：常州昌泰泰供应链主营定制橱柜，2019年与华北联运仓储签订1432万元的运输服务合同，在常州设有2个经营网点。常州泰泰泰制造主营定制橱柜，2020年与西北联运仓储签订1469万元的运输服务合同，在常州设有3个经营网点。常州丰泰泰产业主营定制橱柜，2021年与东北联运仓储签订1506万元的运输服务合同，在常州设有4个经营网点。常州瑞泰泰工贸主营定制橱柜，2022年与华中联运仓储签订1543万元的运输服务合同，在常州设有5个经营网点。常州康泰泰实业主营定制橱柜...",
+    "content_length": 671,
+    "created_at": "2026-10-13T03:29:59.344519+00:00",
+    "updated_at": "2026-10-13T03:37:13.172366+00:00",
+    "file_path": "家居建材-0013.md",
+    "track_id": "insert_20261013_112959_6bf70529",
+    "content_hash": "ec6e894d504c9a14133a2aacf00e32ec",
+    "metadata": {
+      "parse_start_time": 1791862199,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1791862287,
+      "analyzing_stage_skipped": true,
+      "kg_write_state": "graph_mutation_started",
+      "process_start_time": 1791862580,
+      "process_end_time": 1791862633,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "x0013-chunk-000"
+    ]
+  },
+  "x0025": {
+    "status": "processed",
+    "content_summary": "温州物流仓储行业服务商名录（第26期）：温州昌泰丰实业主营智能分拣线，2023年与东南联运仓储签订1560万元的运输服务合同，在温州设有1个经营网点。温州泰泰丰供应链主营智能分拣线，2017年与华南联运仓储签订1597万元的运输服务合同，在温州设有2个经营网点。温州丰泰丰制造主营智能分拣线，2018年与西南联运仓储签订1634万元的运输服务合同，在温州设有3个经营网点。温州瑞泰丰产业主营智能分拣线，2019年与华北联运仓储签订1671万元的运输服务合同，在温州设有4个经营网点。温州康泰丰工贸主营...",
+    "content_length": 683,
+    "created_at": "2026-10-13T03:29:59.344536+00:00",
+    "updated_at": "2026-10-13T03:43:29.154373+00:00",
+    "file_path": "物流仓储-0025.md",
+    "track_id": "insert_20261013_112959_6bf70529",
+    "content_hash": "630841461bb3b0bd9ecd5908897bf12f",
+    "metadata": {
+      "parse_start_time": 1791862199,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1791862633,
+      "analyzing_stage_skipped": true,
+      "kg_write_state": "graph_mutation_started",
+      "process_start_time": 1791862968,
+      "process_end_time": 1791863009,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "x0025-chunk-000"
+    ]
+  },
+  "x0020": {
+    "status": "processed",
+    "content_summary": "宁波食品加工行业服务商名录（第21期）：宁波昌润泰实业主营预制菜与冷链配送，2019年与华北联运仓储签订4540万元的运输服务合同，在宁波设有1个经营网点。宁波泰润泰供应链主营预制菜与冷链配送，2020年与西北联运仓储签订4577万元的运输服务合同，在宁波设有2个经营网点。宁波丰润泰制造主营预制菜与冷链配送，2021年与东北联运仓储签订4614万元的运输服务合同，在宁波设有3个经营网点。宁波瑞润泰产业主营预制菜与冷链配送，2022年与华中联运仓储签订4651万元的运输服务合同，在宁波设有4个经营...",
+    "content_length": 719,
+    "created_at": "2026-10-13T03:29:59.344529+00:00",
+    "updated_at": "2026-10-13T03:41:33.889657+00:00",
+    "file_path": "食品加工-0020.md",
+    "track_id": "insert_20261013_112959_6bf70529",
+    "content_hash": "ca975a6b4d97b4a3350135904926eed8",
+    "metadata": {
+      "parse_start_time": 1791862199,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1791862500,
+      "analyzing_stage_skipped": true,
+      "kg_write_state": "graph_mutation_started",
+      "process_start_time": 1791862819,
+      "process_end_time": 1791862893,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "x0020-chunk-000"
+    ]
+  },
+  "x0006": {
+    "status": "processed",
+    "content_summary": "东莞环保水务行业服务商名录（第7期）：东莞昌嘉昌制造主营工业废水处理设备，2019年与华北联运仓储签订3524万元的运输服务合同，在东莞设有3个经营网点。东莞泰嘉昌产业主营工业废水处理设备，2020年与西北联运仓储签订3561万元的运输服务合同，在东莞设有4个经营网点。东莞丰嘉昌工贸主营工业废水处理设备，2021年与东北联运仓储签订3598万元的运输服务合同，在东莞设有5个经营网点。东莞瑞嘉昌实业主营工业废水处理设备，2022年与华中联运仓储签订3635万元的运输服务合同，在东莞设有1个经营网点...",
+    "content_length": 717,
+    "created_at": "2026-10-13T03:29:59.344509+00:00",
+    "updated_at": "2026-10-13T03:33:34.036319+00:00",
+    "file_path": "环保水务-0006.md",
+    "track_id": "insert_20261013_112959_6bf70529",
+    "content_hash": "1b4962b1b65907d37b0d2fb2dd959633",
+    "metadata": {
+      "parse_start_time": 1791862199,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1791862199,
+      "analyzing_stage_skipped": true,
+      "kg_write_state": "graph_mutation_started",
+      "process_start_time": 1791862315,
+      "process_end_time": 1791862414,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "x0006-chunk-000"
+    ]
+  },
+  "x0021": {
+    "status": "processed",
+    "content_summary": "佛山纺织服装行业服务商名录（第22期）：佛山昌铭泰制造主营功能性面料，2017年与华南联运仓储签订4984万元的运输服务合同，在佛山设有3个经营网点。佛山泰铭泰产业主营功能性面料，2018年与西南联运仓储签订5021万元的运输服务合同，在佛山设有4个经营网点。佛山丰铭泰工贸主营功能性面料，2019年与华北联运仓储签订5058万元的运输服务合同，在佛山设有5个经营网点。佛山瑞铭泰实业主营功能性面料，2020年与西北联运仓储签订5095万元的运输服务合同，在佛山设有1个经营网点。佛山康铭泰供应链主营...",
+    "content_length": 682,
+    "created_at": "2026-10-13T03:29:59.344531+00:00",
+    "updated_at": "2026-10-13T03:42:48.033332+00:00",
+    "file_path": "纺织服装-0021.md",
+    "track_id": "insert_20261013_112959_6bf70529",
+    "content_hash": "57d91c1375c62af95561523a4eb9253f",
+    "metadata": {
+      "parse_start_time": 1791862199,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1791862515,
+      "analyzing_stage_skipped": true,
+      "kg_write_state": "graph_mutation_started",
+      "process_start_time": 1791862857,
+      "process_end_time": 1791862968,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "x0021-chunk-000"
+    ]
+  },
+  "x0014": {
+    "status": "processed",
+    "content_summary": "徐州农业机械行业服务商名录（第15期）：徐州昌丰泰产业主营小型收割机，2017年与华南联运仓储签订1876万元的运输服务合同，在徐州设有4个经营网点。徐州泰丰泰工贸主营小型收割机，2018年与西南联运仓储签订1913万元的运输服务合同，在徐州设有5个经营网点。徐州丰丰泰实业主营小型收割机，2019年与华北联运仓储签订1950万元的运输服务合同，在徐州设有1个经营网点。徐州瑞丰泰供应链主营小型收割机，2020年与西北联运仓储签订1987万元的运输服务合同，在徐州设有2个经营网点。徐州康丰泰制造主营...",
+    "content_length": 682,
+    "created_at": "2026-10-13T03:29:59.344520+00:00",
+    "updated_at": "2026-10-13T03:38:54.415393+00:00",
+    "file_path": "农业机械-0014.md",
+    "track_id": "insert_20261013_112959_6bf70529",
+    "content_hash": "55e869c1e92add23bb7ff324e400bf4d",
+    "metadata": {
+      "parse_start_time": 1791862199,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1791862294,
+      "analyzing_stage_skipped": true,
+      "kg_write_state": "graph_mutation_started",
+      "process_start_time": 1791862591,
+      "process_end_time": 1791862734,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "x0014-chunk-000"
+    ]
+  },
+  "x0022": {
+    "status": "processed",
+    "content_summary": "泉州医药流通行业服务商名录（第23期）：泉州昌锦泰工贸主营冷链药品配送，2022年与华中联运仓储签订5428万元的运输服务合同，在泉州设有5个经营网点。泉州泰锦泰实业主营冷链药品配送，2023年与东南联运仓储签订5465万元的运输服务合同，在泉州设有1个经营网点。泉州丰锦泰供应链主营冷链药品配送，2017年与华南联运仓储签订5502万元的运输服务合同，在泉州设有2个经营网点。泉州瑞锦泰制造主营冷链药品配送，2018年与西南联运仓储签订5539万元的运输服务合同，在泉州设有3个经营网点。泉州康锦泰...",
+    "content_length": 694,
+    "created_at": "2026-10-13T03:29:59.344532+00:00",
+    "updated_at": "2026-10-13T03:42:47.924833+00:00",
+    "file_path": "医药流通-0022.md",
+    "track_id": "insert_20261013_112959_6bf70529",
+    "content_hash": "9f4fe14b39e367dcac1ec87e6ff18565",
+    "metadata": {
+      "parse_start_time": 1791862199,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1791862580,
+      "analyzing_stage_skipped": true,
+      "kg_write_state": "graph_mutation_started",
+      "process_start_time": 1791862858,
+      "process_end_time": 1791862967,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "x0022-chunk-000"
+    ]
+  },
+  "x0000": {
+    "status": "processed",
+    "content_summary": "宁波食品加工行业服务商名录（第1期）：宁波昌昌昌实业主营预制菜与冷链配送，2017年与华南联运仓储签订860万元的运输服务合同，在宁波设有1个经营网点。宁波泰昌昌供应链主营预制菜与冷链配送，2018年与西南联运仓储签订897万元的运输服务合同，在宁波设有2个经营网点。宁波丰昌昌制造主营预制菜与冷链配送，2019年与华北联运仓储签订934万元的运输服务合同，在宁波设有3个经营网点。宁波瑞昌昌产业主营预制菜与冷链配送，2020年与西北联运仓储签订971万元的运输服务合同，在宁波设有4个经营网点。宁波...",
+    "content_length": 714,
+    "created_at": "2026-10-13T03:29:59.344494+00:00",
+    "updated_at": "2026-10-13T03:31:27.143908+00:00",
+    "file_path": "食品加工-0000.md",
+    "track_id": "insert_20261013_112959_6bf70529",
+    "content_hash": "b854ebfcaa4c86c7d10b890df84a3470",
+    "metadata": {
+      "parse_start_time": 1791862199,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1791862199,
+      "analyzing_stage_skipped": true,
+      "kg_write_state": "graph_mutation_started",
+      "process_start_time": 1791862199,
+      "process_end_time": 1791862287,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "x0000-chunk-000"
+    ]
+  },
+  "x0011": {
+    "status": "processed",
+    "content_summary": "佛山纺织服装行业服务商名录（第12期）：佛山昌宏昌制造主营功能性面料，2023年与东南联运仓储签订5744万元的运输服务合同，在佛山设有3个经营网点。佛山泰宏昌产业主营功能性面料，2017年与华南联运仓储签订5781万元的运输服务合同，在佛山设有4个经营网点。佛山丰宏昌工贸主营功能性面料，2018年与西南联运仓储签订5818万元的运输服务合同，在佛山设有5个经营网点。佛山瑞宏昌实业主营功能性面料，2019年与华北联运仓储签订5855万元的运输服务合同，在佛山设有1个经营网点。佛山康宏昌供应链主营...",
+    "content_length": 679,
+    "created_at": "2026-10-13T03:29:59.344516+00:00",
+    "updated_at": "2026-10-13T03:36:20.673352+00:00",
+    "file_path": "纺织服装-0011.md",
+    "track_id": "insert_20261013_112959_6bf70529",
+    "content_hash": "0d94e9c256a017d7000c49a0039cc3ed",
+    "metadata": {
+      "parse_start_time": 1791862199,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1791862199,
+      "analyzing_stage_skipped": true,
+      "kg_write_state": "graph_mutation_started",
+      "process_start_time": 1791862500,
+      "process_end_time": 1791862580,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "x0011-chunk-000"
+    ]
+  },
+  "x0012": {
+    "status": "processed",
+    "content_summary": "泉州医药流通行业服务商名录（第13期）：泉州昌昌泰工贸主营冷链药品配送，2021年与东北联运仓储签订988万元的运输服务合同，在泉州设有5个经营网点。泉州泰昌泰实业主营冷链药品配送，2022年与华中联运仓储签订1025万元的运输服务合同，在泉州设有1个经营网点。泉州丰昌泰供应链主营冷链药品配送，2023年与东南联运仓储签订1062万元的运输服务合同，在泉州设有2个经营网点。泉州瑞昌泰制造主营冷链药品配送，2017年与华南联运仓储签订1099万元的运输服务合同，在泉州设有3个经营网点。泉州康昌泰产...",
+    "content_length": 693,
+    "created_at": "2026-10-13T03:29:59.344517+00:00",
+    "updated_at": "2026-10-13T03:36:38.177854+00:00",
+    "file_path": "医药流通-0012.md",
+    "track_id": "insert_20261013_112959_6bf70529",
+    "content_hash": "f19cdd6172845426d4628dfaf39ea9f1",
+    "metadata": {
+      "parse_start_time": 1791862199,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1791862264,
+      "analyzing_stage_skipped": true,
+      "kg_write_state": "graph_mutation_started",
+      "process_start_time": 1791862515,
+      "process_end_time": 1791862598,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "x0012-chunk-000"
+    ]
+  },
+  "x0024": {
+    "status": "processed",
+    "content_summary": "徐州农业机械行业服务商名录（第25期）：徐州昌昌丰产业主营小型收割机，2018年与西南联运仓储签订1116万元的运输服务合同，在徐州设有4个经营网点。徐州泰昌丰工贸主营小型收割机，2019年与华北联运仓储签订1153万元的运输服务合同，在徐州设有5个经营网点。徐州丰昌丰实业主营小型收割机，2020年与西北联运仓储签订1190万元的运输服务合同，在徐州设有1个经营网点。徐州瑞昌丰供应链主营小型收割机，2021年与东北联运仓储签订1227万元的运输服务合同，在徐州设有2个经营网点。徐州康昌丰制造主营...",
+    "content_length": 682,
+    "created_at": "2026-10-13T03:29:59.344535+00:00",
+    "updated_at": "2026-10-13T03:43:45.539643+00:00",
+    "file_path": "农业机械-0024.md",
+    "track_id": "insert_20261013_112959_6bf70529",
+    "content_hash": "1b5056bf4fcbb92e4af402892289f081",
+    "metadata": {
+      "parse_start_time": 1791862199,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1791862598,
+      "analyzing_stage_skipped": true,
+      "kg_write_state": "graph_mutation_started",
+      "process_start_time": 1791862967,
+      "process_end_time": 1791863025,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "x0024-chunk-000"
+    ]
+  },
+  "x0018": {
+    "status": "processed",
+    "content_summary": "潍坊汽车零部件行业服务商名录（第19期）：潍坊昌嘉泰供应链主营轻量化结构件，2023年与东南联运仓储签订3652万元的运输服务合同，在潍坊设有2个经营网点。潍坊泰嘉泰制造主营轻量化结构件，2017年与华南联运仓储签订3689万元的运输服务合同，在潍坊设有3个经营网点。潍坊丰嘉泰产业主营轻量化结构件，2018年与西南联运仓储签订3726万元的运输服务合同，在潍坊设有4个经营网点。潍坊瑞嘉泰工贸主营轻量化结构件，2019年与华北联运仓储签订3763万元的运输服务合同，在潍坊设有5个经营网点。潍坊康嘉...",
+    "content_length": 696,
+    "created_at": "2026-10-13T03:29:59.344526+00:00",
+    "updated_at": "2026-10-13T03:40:58.496587+00:00",
+    "file_path": "汽车零部件-0018.md",
+    "track_id": "insert_20261013_112959_6bf70529",
+    "content_hash": "02c62ce191e98dbd256d63524305b1ea",
+    "metadata": {
+      "parse_start_time": 1791862199,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1791862414,
+      "analyzing_stage_skipped": true,
+      "kg_write_state": "graph_mutation_started",
+      "process_start_time": 1791862734,
+      "process_end_time": 1791862858,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "x0018-chunk-000"
+    ]
+  },
+  "x0007": {
+    "status": "processed",
+    "content_summary": "烟台酒店餐饮行业服务商名录（第8期）：烟台昌恒昌工贸主营连锁商务酒店，2017年与华南联运仓储签订3968万元的运输服务合同，在烟台设有5个经营网点。烟台泰恒昌实业主营连锁商务酒店，2018年与西南联运仓储签订4005万元的运输服务合同，在烟台设有1个经营网点。烟台丰恒昌供应链主营连锁商务酒店，2019年与华北联运仓储签订4042万元的运输服务合同，在烟台设有2个经营网点。烟台瑞恒昌制造主营连锁商务酒店，2020年与西北联运仓储签订4079万元的运输服务合同，在烟台设有3个经营网点。烟台康恒昌产...",
+    "content_length": 693,
+    "created_at": "2026-10-13T03:29:59.344511+00:00",
+    "updated_at": "2026-10-13T03:35:00.456518+00:00",
+    "file_path": "酒店餐饮-0007.md",
+    "track_id": "insert_20261013_112959_6bf70529",
+    "content_hash": "61f6c460b248116b049ce7e20de7ebed",
+    "metadata": {
+      "parse_start_time": 1791862199,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1791862199,
+      "analyzing_stage_skipped": true,
+      "kg_write_state": "graph_mutation_started",
+      "process_start_time": 1791862387,
+      "process_end_time": 1791862500,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "x0007-chunk-000"
+    ]
+  },
+  "x0016": {
+    "status": "processed",
+    "content_summary": "东莞环保水务行业服务商名录（第17期）：东莞昌康泰制造主营工业废水处理设备，2020年与西北联运仓储签订2764万元的运输服务合同，在东莞设有3个经营网点。东莞泰康泰产业主营工业废水处理设备，2021年与东北联运仓储签订2801万元的运输服务合同，在东莞设有4个经营网点。东莞丰康泰工贸主营工业废水处理设备，2022年与华中联运仓储签订2838万元的运输服务合同，在东莞设有5个经营网点。东莞瑞康泰实业主营工业废水处理设备，2023年与东南联运仓储签订2875万元的运输服务合同，在东莞设有1个经营网...",
+    "content_length": 718,
+    "created_at": "2026-10-13T03:29:59.344523+00:00",
+    "updated_at": "2026-10-13T03:39:15.465554+00:00",
+    "file_path": "环保水务-0016.md",
+    "track_id": "insert_20261013_112959_6bf70529",
+    "content_hash": "a15439dfc9841e37338c22b00100cafa",
+    "metadata": {
+      "parse_start_time": 1791862199,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1791862387,
+      "analyzing_stage_skipped": true,
+      "kg_write_state": "graph_mutation_started",
+      "process_start_time": 1791862633,
+      "process_end_time": 1791862755,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "x0016-chunk-000"
+    ]
+  },
+  "x0005": {
+    "status": "processed",
+    "content_summary": "温州物流仓储行业服务商名录（第6期）：温州昌盛昌实业主营智能分拣线，2021年与东北联运仓储签订3080万元的运输服务合同，在温州设有1个经营网点。温州泰盛昌供应链主营智能分拣线，2022年与华中联运仓储签订3117万元的运输服务合同，在温州设有2个经营网点。温州丰盛昌制造主营智能分拣线，2023年与东南联运仓储签订3154万元的运输服务合同，在温州设有3个经营网点。温州瑞盛昌产业主营智能分拣线，2017年与华南联运仓储签订3191万元的运输服务合同，在温州设有4个经营网点。温州康盛昌工贸主营智...",
+    "content_length": 682,
+    "created_at": "2026-10-13T03:29:59.344507+00:00",
+    "updated_at": "2026-10-13T03:33:07.933778+00:00",
+    "file_path": "物流仓储-0005.md",
+    "track_id": "insert_20261013_112959_6bf70529",
+    "content_hash": "09cbf455d963a2e27a47f9a60368db5c",
+    "metadata": {
+      "parse_start_time": 1791862199,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1791862199,
+      "analyzing_stage_skipped": true,
+      "kg_write_state": "graph_mutation_started",
+      "process_start_time": 1791862294,
+      "process_end_time": 1791862387,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "x0005-chunk-000"
+    ]
+  },
+  "d12": {
+    "status": "processed",
+    "content_summary": "华东智算中心的备件仓库采用内部编号管理，其中主仓库的编号为 WH-19，该仓库由云枢科技负责运营，主要承担服务器备件与网络模块的周转和存储。",
+    "content_length": 70,
+    "created_at": "2026-10-13T12:23:03.502482+00:00",
+    "updated_at": "2026-10-13T12:23:33.135424+00:00",
+    "file_path": "备件仓库编号.md",
+    "track_id": "insert_20261013_202303_2a2b7f6b",
+    "content_hash": "e1fffa479990ab84499ba48036a2b036",
+    "metadata": {
+      "parse_start_time": 1791894183,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1791894183,
+      "analyzing_stage_skipped": true,
+      "kg_write_state": "graph_mutation_started",
+      "process_start_time": 1791894194,
+      "process_end_time": 1791894213,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "d12-chunk-000"
+    ]
+  },
+  "d13": {
+    "status": "processed",
+    "content_summary": "仓库编号对照：WH-17 位于苏州，WH-18 位于常州，WH-19 位于合肥，WH-20 位于无锡。",
+    "content_length": 51,
+    "created_at": "2026-10-13T12:23:03.502484+00:00",
+    "updated_at": "2026-10-13T12:23:40.200044+00:00",
+    "file_path": "仓库编号对照.md",
+    "track_id": "insert_20261013_202303_2a2b7f6b",
+    "content_hash": "c8d38015dcb7cc7643193c7e5f89abee",
+    "metadata": {
+      "parse_start_time": 1791894183,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1791894183,
+      "analyzing_stage_skipped": true,
+      "kg_write_state": "graph_mutation_started",
+      "process_start_time": 1791894202,
+      "process_end_time": 1791894220,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "d13-chunk-000"
+    ]
+  },
+  "d9": {
+    "status": "processed",
+    "content_summary": "云枢科技对芯片供应商采用内部编号管理，其主要AI训练芯片供应商的编号为 SUP-8802，该编号在采购系统中用于替代供应商名称。",
+    "content_length": 64,
+    "created_at": "2026-10-13T12:23:03.502469+00:00",
+    "updated_at": "2026-10-13T12:23:38.261938+00:00",
+    "file_path": "供应商编号管理.md",
+    "track_id": "insert_20261013_202303_2a2b7f6b",
+    "content_hash": "2c67334c96c56b0b963559cfe842e076",
+    "metadata": {
+      "parse_start_time": 1791894183,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1791894183,
+      "analyzing_stage_skipped": true,
+      "kg_write_state": "graph_mutation_started",
+      "process_start_time": 1791894183,
+      "process_end_time": 1791894218,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "d9-chunk-000"
+    ]
+  },
+  "d10": {
+    "status": "processed",
+    "content_summary": "供应商编号 SUP-8802 的企业注册地为 3202，主营AI训练芯片，供货周期为八周。",
+    "content_length": 45,
+    "created_at": "2026-10-13T12:23:03.502477+00:00",
+    "updated_at": "2026-10-13T12:23:14.373580+00:00",
+    "file_path": "供应商注册信息.md",
+    "track_id": "insert_20261013_202303_2a2b7f6b",
+    "content_hash": "a63059c6b6dbd782916136b4400348d1",
+    "metadata": {
+      "parse_start_time": 1791894183,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1791894183,
+      "analyzing_stage_skipped": true,
+      "kg_write_state": "graph_mutation_started",
+      "process_start_time": 1791894183,
+      "process_end_time": 1791894194,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "d10-chunk-000"
+    ]
+  },
+  "d11": {
+    "status": "processed",
+    "content_summary": "地区代码对照表：3201 对应南京，3202 对应无锡，3203 对应苏州，3204 对应常州，3205 对应南通。",
+    "content_length": 58,
+    "created_at": "2026-10-13T12:23:03.502480+00:00",
+    "updated_at": "2026-10-13T12:23:22.057590+00:00",
+    "file_path": "地区代码对照表.md",
+    "track_id": "insert_20261013_202303_2a2b7f6b",
+    "content_hash": "5b595ea93cf4f508d92d155853e324ce",
+    "metadata": {
+      "parse_start_time": 1791894183,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1791894183,
+      "analyzing_stage_skipped": true,
+      "kg_write_state": "graph_mutation_started",
+      "process_start_time": 1791894183,
+      "process_end_time": 1791894202,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "d11-chunk-000"
+    ]
+  }
+}
