@@ -19,7 +19,8 @@
     "themeToggle": {
       "switchToLight": "切换到浅色主题",
       "switchToDark": "切换到深色主题"
-    }
+    },
+    "ontology": "本体"
   },
   "login": {
     "description": "请输入您的账号和密码登录系统",
@@ -540,5 +541,48 @@
   },
   "retrievalHistory": {
     "quotaDropped": "浏览器存储空间已满：聊天历史已停止保存。当前对话在离开页面前仍然可见。"
+  },
+  "ontology": {
+    "title": "本体",
+    "subtitle": "独立的本体模型（TBox），不参与检索，也不与知识图谱融合。",
+    "namePlaceholder": "名称（可选）",
+    "importing": "导入中…",
+    "import": "导入",
+    "empty": "还没有本体，导入 OWL / Turtle / JSON-LD 文件。",
+    "selectHint": "选择或导入一个本体。",
+    "confirmDelete": "确定删除这个本体？",
+    "validate": "校验",
+    "export": "导出 TTL",
+    "delete": "删除",
+    "classes": "类",
+    "properties": "属性",
+    "constraints": "约束",
+    "validation": "校验",
+    "label": "名称",
+    "kind": "类型",
+    "domain": "定义域",
+    "range": "值域",
+    "characteristics": "特征",
+    "class": "类",
+    "property": "属性",
+    "value": "值",
+    "validateHint": "点「校验」检查 TBox。",
+    "validationOk": "未发现错误",
+    "validationFail": "校验发现错误",
+    "noIssues": "没有问题",
+    "run": "运行",
+    "askResult": "布尔结果",
+    "chooseFile": "选择文件",
+    "noFile": "未选择文件（可拖拽到此处）",
+    "graphTab": "图谱",
+    "parents": "父类",
+    "children": "子类",
+    "relatedProperties": "相关属性",
+    "graph": {
+      "clickHint": "点击节点查看详情",
+      "empty": "没有可绘制的类或属性",
+      "propertyNodes": "显示属性节点",
+      "classEdges": "按类画关系"
+    }
   }
 }

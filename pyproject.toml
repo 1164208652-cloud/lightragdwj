@@ -41,6 +41,9 @@ dependencies = [
     "pypinyin",
     "PyYAML>=6.0,<7.0",
     "python-dotenv",
+    # Ontology tab: parse/validate/export OWL-as-RDF-XML, Turtle, JSON-LD.
+    # Pure Python, so it goes into the offline Windows wheelhouse unchanged.
+    "rdflib>=7.0.0,<8.0.0",
     "setuptools",
     "tenacity",
     # 0.7.0 adds o200k_base, required by the default gpt-4o-mini, and is the

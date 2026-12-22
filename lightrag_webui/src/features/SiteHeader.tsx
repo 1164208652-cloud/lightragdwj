@@ -49,6 +49,9 @@ function TabsNavigation() {
         <NavigationTab value="retrieval" currentTab={currentTab}>
           {t('header.retrieval')}
         </NavigationTab>
+        <NavigationTab value="ontology" currentTab={currentTab}>
+          {t('header.ontology')}
+        </NavigationTab>
       </TabsList>
     </div>
   )

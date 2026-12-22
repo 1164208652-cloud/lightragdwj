@@ -19,7 +19,8 @@
     "themeToggle": {
       "switchToLight": "Switch to light theme",
       "switchToDark": "Switch to dark theme"
-    }
+    },
+    "ontology": "Ontology"
   },
   "login": {
     "description": "Please enter your account and password to log in to the system",
@@ -540,5 +541,48 @@
   },
   "retrievalHistory": {
     "quotaDropped": "Browser storage is full: the chat history is no longer being saved. The current conversation stays visible until you leave the page."
+  },
+  "ontology": {
+    "title": "Ontology",
+    "subtitle": "Independent TBox models. Not used by retrieval or the knowledge graph.",
+    "namePlaceholder": "Name (optional)",
+    "importing": "Importing...",
+    "import": "Import",
+    "empty": "No ontology yet. Import an OWL/Turtle/JSON-LD file.",
+    "selectHint": "Select an ontology, or import one.",
+    "confirmDelete": "Delete this ontology?",
+    "validate": "Validate",
+    "export": "Export TTL",
+    "delete": "Delete",
+    "classes": "Classes",
+    "properties": "Properties",
+    "constraints": "Constraints",
+    "validation": "Validation",
+    "label": "Label",
+    "kind": "Kind",
+    "domain": "Domain",
+    "range": "Range",
+    "characteristics": "Characteristics",
+    "class": "Class",
+    "property": "Property",
+    "value": "Value",
+    "validateHint": "Run Validate to check the TBox.",
+    "validationOk": "No errors found",
+    "validationFail": "Validation found errors",
+    "noIssues": "No issues",
+    "run": "Run",
+    "askResult": "Boolean",
+    "chooseFile": "Choose file",
+    "noFile": "No file selected (or drop it here)",
+    "graphTab": "Graph",
+    "parents": "Parents",
+    "children": "Children",
+    "relatedProperties": "Related properties",
+    "graph": {
+      "clickHint": "Click a node to see its details",
+      "empty": "Nothing to draw: no classes or properties",
+      "propertyNodes": "Show property nodes",
+      "classEdges": "Draw as class edges"
+    }
   }
 }
