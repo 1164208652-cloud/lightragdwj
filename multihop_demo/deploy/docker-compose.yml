@@ -1,0 +1,65 @@
+# Portable LightRAG deployment -- image only, no source tree required.
+#
+# The index under ./data/rag_storage is shipped PRE-BUILT, so the target machine
+# never re-indexes and never pays extraction cost. It only needs the two API keys
+# in .env to answer questions (query-time embedding + generation).
+#
+# Verified on the packaging machine with Docker 29.8.2; the published image is a
+# multi-arch manifest that includes linux/amd64, which is what Windows x86_64
+# pulls. The WebUI is baked into the image (Dockerfile stage frontend-builder),
+# so no Node/Bun is needed on the target machine.
+
+services:
+  lightrag:
+    image: ghcr.io/hkuds/lightrag:latest
+    container_name: lightrag
+    restart: unless-stopped
+
+    ports:
+      # Bound to loopback on purpose: with no LIGHTRAG_API_KEY in .env every
+      # endpoint is public. Change the left side to 0.0.0.0 to expose it on the
+      # LAN -- and set LIGHTRAG_API_KEY first.
+      - "127.0.0.1:${PORT:-9621}:9621"
+
+    volumes:
+      - ./data/rag_storage:/app/data/rag_storage
+      - ./data/inputs:/app/data/inputs
+      - ./data/prompts:/app/data/prompts
+      - ./.env:/app/.env
+      # The verification CLIs (verify-embedding, probe, selftest) run INSIDE this
+      # container -- the target machine has no Python environment of its own, and
+      # the image already carries lightrag + numpy. Kept read-write only because
+      # `eval` writes results.json beside them; nothing else in there is modified.
+      - ./multihop_demo:/app/multihop_demo
+      # Internal HTTPS behind a private CA: mount the root certificate here and
+      # set SSL_CERT_FILE below, or Python raises CERTIFICATE_VERIFY_FAILED
+      # against the intranet endpoint. Harmless while commented out.
+      # - ./certs/ca.pem:/app/certs/ca.pem:ro
+
+    environment:
+      WORKING_DIR: "/app/data/rag_storage"
+      INPUT_DIR: "/app/data/inputs"
+      PROMPT_DIR: "/app/data/prompts"
+      # Inside the container the server must listen on 0.0.0.0 for the published
+      # port to reach it. The host-side binding above is what keeps it local.
+      HOST: "0.0.0.0"
+      PORT: "9621"
+      # Uncomment together with the certs volume above when the intranet API is
+      # HTTPS signed by an internal CA.
+      # SSL_CERT_FILE: "/app/certs/ca.pem"
+
+    extra_hosts:
+      # Reaches a model server running on the Windows host (Ollama, LM Studio,
+      # vLLM) as http://host.docker.internal:11434 from inside the container.
+      - "host.docker.internal:host-gateway"
+
+    healthcheck:
+      test:
+        - CMD-SHELL
+        - >-
+          python -c "import urllib.request;
+          urllib.request.urlopen('http://127.0.0.1:9621/health')" || exit 1
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 90s
